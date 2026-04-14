@@ -1,1 +1,1 @@
-Welcome to the automated-electromechanical-toy wiki!
+Welcome to the automated electromechanical toy wiki!
